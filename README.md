@@ -4,7 +4,7 @@
 
 Anti static films are specialized packaging materials designed to help reduce electrostatic charge accumulation and minimize dust attraction. They are widely used in industries where sensitive products require suitable packaging and protection during handling, storage, and transportation.
 
-Spine Poly is an **Anti Static Film Manufacturer(https://www.spinepoly.com/anti-static-film-for-medical-packaging/)** offering polyethylene-based anti static film solutions for medical packaging and sensitive component applications. These films are designed to support different industrial packaging requirements where static control is an important consideration.
+Spine Poly is an **[Anti Static Film Manufacturer](https://www.spinepoly.com/anti-static-film-for-medical-packaging/)** offering polyethylene-based anti static film solutions for medical packaging and sensitive component applications. These films are designed to support different industrial packaging requirements where static control is an important consideration.
 
 ## What Are Anti Static Films?
 
